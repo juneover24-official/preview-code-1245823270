@@ -1,7 +1,7 @@
 {
   "qq_number": "1245823270",
   "group_number": "1048541914",
-  "updated_at": "2026-12-28T14:16:22+00:00",
+  "updated_at": "2026-12-28T14:32:34+00:00",
   "skins": [
     {
       "name": "星月雪熊",
@@ -108,6 +108,12 @@
       "file": "旧梦缓存站.bdi",
       "thumb": "旧梦缓存站.bdi_py_26_light_thumb.png",
       "full": "旧梦缓存站.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "旧梦缓存站",
+      "file": "旧梦缓存站.bds",
+      "thumb": "旧梦缓存站.bds_py_26_light_thumb.png",
+      "full": "旧梦缓存站.bds_py_26_light_thumb.png"
     }
   ]
 }
